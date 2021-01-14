@@ -22,5 +22,6 @@ All the html elements can be tested with Styleguide module. This is a list of co
 * Hero block
 * Login page
 * Create account form
+* User page 
 
 
