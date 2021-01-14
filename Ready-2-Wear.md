@@ -13,8 +13,14 @@ All the html elements can be tested with Styleguide module. This is a list of co
 * Default views
   * Promoted content
   * Recent comments
+  * Recent content
 * Comments
 * Menu
+  * Submenu items (??)
 * Taxonomy pages
+* Breadcrumbs
+* Hero block
+* Login page
+* Create account form
 
 
